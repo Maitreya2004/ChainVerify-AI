@@ -1,0 +1,42 @@
+# ChainVerify AI - AI Forgery Detection Module
+
+# Core Dependencies
+flask==3.0.0
+flask-cors==4.0.0
+flask-restful==0.3.10
+gunicorn==21.2.0
+
+# Image Processing
+opencv-python==4.8.1.78
+Pillow==10.1.0
+numpy==1.26.2
+
+# OCR
+pytesseract==0.3.10
+
+# Machine Learning
+tensorflow==2.15.0
+keras==3.0.0
+scikit-learn==1.3.2
+scikit-image==0.22.0
+
+# Image Analysis
+imagehash==4.3.1
+exifread==3.0.0
+
+# PDF Processing
+PyPDF2==3.0.1
+pdf2image==1.16.3
+PyMuPDF==1.23.7
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+werkzeug==3.0.1
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Type Hints
+typing-extensions==4.8.0
